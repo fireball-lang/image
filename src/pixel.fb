@@ -33,9 +33,7 @@ impl R8 : Eq[Self] {
 
 impl R8 : Display {
     pub func display(self, fmt: Formatter) {
-        fmt.str("(");
-        fmt.u64(self.r, 10);
-        fmt.str(")");
+        fmt.str("(").u64(self.r).str(")");
     }
 }
 
@@ -65,11 +63,7 @@ impl RG8 : Eq[Self] {
 
 impl RG8 : Display {
     pub func display(self, fmt: Formatter) {
-        fmt.str("(");
-        fmt.u64(self.r, 10);
-        fmt.str(", ");
-        fmt.u64(self.g, 10);
-        fmt.str(")");
+        fmt.str("(").u64(self.r).str(", ").u64(self.g).str(")");
     }
 }
 
@@ -100,13 +94,7 @@ impl RGB8 : Eq[Self] {
 
 impl RGB8 : Display {
     pub func display(self, fmt: Formatter) {
-        fmt.str("(");
-        fmt.u64(self.r, 10);
-        fmt.str(", ");
-        fmt.u64(self.g, 10);
-        fmt.str(", ");
-        fmt.u64(self.b, 10);
-        fmt.str(")");
+        fmt.str("(").u64(self.r).str(", ").u64(self.g).str(", ").u64(self.b).str(")");
     }
 }
 
@@ -138,14 +126,6 @@ impl RGBA8 : Eq[Self] {
 
 impl RGBA8 : Display {
     pub func display(self, fmt: Formatter) {
-        fmt.str("(");
-        fmt.u64(self.r, 10);
-        fmt.str(", ");
-        fmt.u64(self.g, 10);
-        fmt.str(", ");
-        fmt.u64(self.b, 10);
-        fmt.str(", ");
-        fmt.u64(self.a, 10);
-        fmt.str(")");
+        fmt.str("(").u64(self.r).str(", ").u64(self.g).str(", ").u64(self.b).str(", ").u64(self.a).str(")");
     }
 }

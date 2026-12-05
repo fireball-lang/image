@@ -1,6 +1,9 @@
 name = "image"
-type = "library"
+type = "executable"
+
+[profile.fb]
+backend = "fireball"
 
 [[dependency]]
 url = "https://github.com/fireball-lang/std.git"
-revision = "c6a78187165305c09a890a8a8afc95e65d66d43c"
+revision = "a02ca359cd60035a0d0544aa7f2bb6862fdc98db"
